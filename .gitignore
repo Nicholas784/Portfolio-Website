@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# IDE/Editor files
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
